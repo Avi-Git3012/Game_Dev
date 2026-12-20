@@ -535,13 +535,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 482685563}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.08717229, y: 0.89959055, z: -0.21045254, w: -0.3726226}
-  m_LocalPosition: {x: 4.9168, y: 1.4156, z: 3.1408}
+  m_LocalRotation: {x: -0.11106488, y: 0.93683344, z: -0.19888158, w: -0.26543167}
+  m_LocalPosition: {x: 6.202, y: 1.201, z: 2.006}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 25.569, y: -149.844, z: -6.526}
 --- !u!1 &832575517
 GameObject:
   m_ObjectHideFlags: 0
@@ -603,6 +603,7 @@ GameObject:
   - component: {fileID: 947633641}
   - component: {fileID: 947633640}
   - component: {fileID: 947633639}
+  - component: {fileID: 947633643}
   m_Layer: 0
   m_Name: Mysphere
   m_TagString: Untagged
@@ -697,12 +698,25 @@ Transform:
   m_GameObject: {fileID: 947633638}
   serializedVersion: 2
   m_LocalRotation: {x: 0.03300133, y: -0.07092873, z: -0.0023479448, w: 0.99693257}
-  m_LocalPosition: {x: 0.859, y: 0.232, z: -0.749}
+  m_LocalPosition: {x: -0.98, y: -0.84, z: -5.59}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 401863220}
   m_LocalEulerAnglesHint: {x: 3.754, y: -8.157, z: -0.538}
+--- !u!114 &947633643
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 947633638}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 80834b5d16d291b46b45e209eb6f5ace, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Mover
+  speed: 2
 --- !u!1 &2002359894
 GameObject:
   m_ObjectHideFlags: 0
