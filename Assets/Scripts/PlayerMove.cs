@@ -4,8 +4,8 @@ using UnityEngine.InputSystem;
 public class PlayerMove : MonoBehaviour
 {
     public float speed = 6f;
-    public float limitX = 8f;
-    public float limitY = 4f;
+    public float limitX = 10f;
+    public float limitY = 6f;
 
     Rigidbody rb;
     Vector2 input;
